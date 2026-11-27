@@ -52,4 +52,4 @@ npm run dev
 - Un job rejoué ne crée jamais de doublon (`ON CONFLICT DO UPDATE`).
 - `SIGINT`/`SIGTERM` attendent la fin du job actif avant fermeture.
 
-Documentation complète : [`../docs/harvester.md`](../docs/harvester.md).
+Documentation complète : [`../docs/04_api_cache_harvester.md`](../docs/04_api_cache_harvester.md).

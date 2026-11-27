@@ -99,22 +99,20 @@ podman-compose down    # ou : docker compose down
 - étiquetage SELinux `:z`, volumes nommés pour `node_modules`, attente active de `/health`, arrêt propre sur `Ctrl-C` ;
 - génération d'un `frontend/.env` public uniquement (les secrets serveur restent côté backend).
 
-## **📚 Documentation par Fonctionnalité**
+## **📚 Documentation (Chapitres 00 → 08)**
 
-Chaque grande fonctionnalité possède un document dédié dans [`docs/`](./docs/README.md) :
+Documentation structurée par chapitres, économe en tokens et optimisée pour les agents IA — point d'entrée : [**`docs/00_sommaire.md`**](./docs/00_sommaire.md).
 
-| Document | Contenu |
-| :---- | :---- |
-| [`docs/sommaire_projet.md`](./docs/sommaire_projet.md) | Vue d'ensemble, architecture, composants et démarrage rapide |
-| [`docs/sommaire_docs.md`](./docs/sommaire_docs.md) | Index complet et parcours de lecture de la documentation |
-| [`docs/launcher.md`](./docs/launcher.md) | Bootstrap des dépendances, lancement automatique et arrêt propre |
-| [`docs/api-cache.md`](./docs/api-cache.md) | Appels API, normalisation, sauvegarde en base, hydratation des enfants |
-| [`docs/harvester.md`](./docs/harvester.md) | Worker asynchrone, files, rate-limiting et adaptateurs |
-| [`docs/object-model.md`](./docs/object-model.md) | Structure des objets, EAV, machine à états et modules réutilisables |
-| [`docs/spa-offline.md`](./docs/spa-offline.md) | SPA, menus, chargement asynchrone et mode hors-ligne |
-
-Le modèle obligatoire et le cycle de mise à jour sont décrits dans [`docs/README.md`](./docs/README.md).
-
-Le document [Architecture d'enrichissement API](./docs/architecture_syst_me_appels_api_et_sauvegarde_intelligente.md) complète la partie API avec les optimisations avancées : ETag / `If-None-Match`, negative caching, filtre de Bloom, déduplication en vol et merge non destructif.
+| Ch. | Document | Contenu |
+| :-: | :---- | :---- |
+| 00 | [`docs/00_sommaire.md`](./docs/00_sommaire.md) | Sommaire, routage IA, arborescence, commandes & matrice `[IMPL]`/`[SPEC]` |
+| 01 | [`docs/01_architecture_infra.md`](./docs/01_architecture_infra.md) | Stack + versions, invariants, Compose/Podman, `start.sh`, `.env`, EAS |
+| 02 | [`docs/02_regles_ia_pieges.md`](./docs/02_regles_ia_pieges.md) | Règles obligatoires (≤ 100 lignes, sécurité) & 20 anti-patterns |
+| 03 | [`docs/03_backend_db_modele.md`](./docs/03_backend_db_modele.md) | API Hono, Drizzle/PostGIS, migrations + modèle cible EAV/États/Auth |
+| 04 | [`docs/04_api_cache_harvester.md`](./docs/04_api_cache_harvester.md) | Souveraineté, cache/SWR/ETag/Bloom, Harvester BullMQ/Zod & adaptateurs |
+| 05 | [`docs/05_frontend_spa_offline.md`](./docs/05_frontend_spa_offline.md) | Expo Router (Web/Android/iOS), composants, SPA, offline & SEO |
+| 06 | [`docs/06_charte_ux_ui.md`](./docs/06_charte_ux_ui.md) | Design tokens `theme.ts`, glassmorphisme « Clouds » & accessibilité AA/senior |
+| 07 | [`docs/07_avancement_tests.md`](./docs/07_avancement_tests.md) | État réel, suites de tests, validations & roadmap prioritaire |
+| 08 | [`docs/08_protocoles_templates.md`](./docs/08_protocoles_templates.md) | Protocole « Copier et Faire Mieux » & modèle de document de fonctionnalité |
 
 *Conçu pour l'échelle. Bâti pour la vitesse.*
