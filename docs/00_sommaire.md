@@ -1,6 +1,6 @@
 # 00 — Sommaire & Routage IA (The Universal Stack / `realstack`)
 
-> **Chapitre 0** | **Point d'entrée unique** | **Maj :** 2026-11-27
+> **Chapitre 0** | **Point d'entrée unique** | **Maj :** 2026-11-29
 > **Thèse :** Plateforme full-TypeScript, AI-Native, file-based, spatiale par défaut (Web SPA + Android + iOS). Assemble/normalise des données externes sans jamais inventer de donnée centrale.
 
 ## 1. Routage de lecture (charger UNIQUEMENT les chapitres utiles)
@@ -9,11 +9,11 @@
 | :-: | :--- | :--- | :--- |
 | 0 | [00_sommaire.md](./00_sommaire.md) | Index, carte repo, commandes, matrice `[IMPL]`/`[SPEC]` | Toujours en premier |
 | 1 | [01_architecture_infra.md](./01_architecture_infra.md) | Stack + versions, invariants, Compose/Podman, `start.sh`, `.env`, EAS | Infra, Docker/Podman, env, déploiement |
-| 2 | [02_regles_ia_pieges.md](./02_regles_ia_pieges.md) | Règles de code obligatoires (≤100L, sécurité) + 20 anti-patterns | Avant toute écriture/refactor de code |
+| 2 | [02_regles_ia_pieges.md](./02_regles_ia_pieges.md) | Règles de code obligatoires (≤100L, sécurité) + 23 anti-patterns | Avant toute écriture/refactor de code |
 | 3 | [03_backend_db_modele.md](./03_backend_db_modele.md) | API Hono, Drizzle/PostGIS, migrations `[IMPL]` + EAV/États/Auth `[SPEC]` | Backend, SQL, schéma, endpoints |
 | 4 | [04_api_cache_harvester.md](./04_api_cache_harvester.md) | Souveraineté, Cache/SWR/ETag/Bloom, Harvester BullMQ/Zod, adaptateurs | API externes, queues Redis, ingestion |
-| 5 | [05_frontend_spa_offline.md](./05_frontend_spa_offline.md) | Expo Router, client API, composants `[IMPL]` + SPA/Offline/SEO `[SPEC]` | Frontend, écrans, navigation, hors-ligne |
-| 6 | [06_charte_ux_ui.md](./06_charte_ux_ui.md) | Design tokens `theme.ts`, glassmorphisme "Clouds", accessibilité AA/senior | Tout composant/style UI |
+| 5 | [05_frontend_spa_offline.md](./05_frontend_spa_offline.md) | Expo Router, composants `[IMPL]` + SPA ancrée/ScrollSpy, Zero CLS, Offline/SEO `[SPEC]` | Frontend, écrans, navigation, hors-ligne |
+| 6 | [06_charte_ux_ui.md](./06_charte_ux_ui.md) | Jakob/Hick/Fitts, tokens `theme.ts`, verre empilé (≤3 cartes), tags/micro-labels, AA/senior | Tout composant/style UI |
 | 7 | [07_avancement_tests.md](./07_avancement_tests.md) | État réel, commandes de tests, validations, pièges ops, roadmap | Planification, QA, fin de session |
 | 8 | [08_protocoles_templates.md](./08_protocoles_templates.md) | Protocole "Copier et Faire Mieux" + Template Feature Doc + cycle sync | Audit concurrentiel, nouvelle doc |
 

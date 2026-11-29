@@ -107,11 +107,11 @@ Documentation structurée par chapitres, économe en tokens et optimisée pour l
 | :-: | :---- | :---- |
 | 00 | [`docs/00_sommaire.md`](./docs/00_sommaire.md) | Sommaire, routage IA, arborescence, commandes & matrice `[IMPL]`/`[SPEC]` |
 | 01 | [`docs/01_architecture_infra.md`](./docs/01_architecture_infra.md) | Stack + versions, invariants, Compose/Podman, `start.sh`, `.env`, EAS |
-| 02 | [`docs/02_regles_ia_pieges.md`](./docs/02_regles_ia_pieges.md) | Règles obligatoires (≤ 100 lignes, sécurité) & 20 anti-patterns |
+| 02 | [`docs/02_regles_ia_pieges.md`](./docs/02_regles_ia_pieges.md) | Règles obligatoires (≤ 100 lignes, sécurité) & 23 anti-patterns |
 | 03 | [`docs/03_backend_db_modele.md`](./docs/03_backend_db_modele.md) | API Hono, Drizzle/PostGIS, migrations + modèle cible EAV/États/Auth |
 | 04 | [`docs/04_api_cache_harvester.md`](./docs/04_api_cache_harvester.md) | Souveraineté, cache/SWR/ETag/Bloom, Harvester BullMQ/Zod & adaptateurs |
-| 05 | [`docs/05_frontend_spa_offline.md`](./docs/05_frontend_spa_offline.md) | Expo Router (Web/Android/iOS), composants, SPA, offline & SEO |
-| 06 | [`docs/06_charte_ux_ui.md`](./docs/06_charte_ux_ui.md) | Design tokens `theme.ts`, glassmorphisme « Clouds » & accessibilité AA/senior |
+| 05 | [`docs/05_frontend_spa_offline.md`](./docs/05_frontend_spa_offline.md) | Expo Router (Web/Android/iOS), SPA ancrée/ScrollSpy, Zero CLS, offline & SEO |
+| 06 | [`docs/06_charte_ux_ui.md`](./docs/06_charte_ux_ui.md) | Jakob/Hick/Fitts, tokens `theme.ts`, verre empilé (≤ 3 cartes), tags & accessibilité AA/senior |
 | 07 | [`docs/07_avancement_tests.md`](./docs/07_avancement_tests.md) | État réel, suites de tests, validations & roadmap prioritaire |
 | 08 | [`docs/08_protocoles_templates.md`](./docs/08_protocoles_templates.md) | Protocole « Copier et Faire Mieux » & modèle de document de fonctionnalité |
 
